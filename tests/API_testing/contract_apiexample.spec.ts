@@ -8,9 +8,7 @@ import { test, expect } from '@playwright/test';
  * apiexample.spec.ts checks example values instead, such as the word "Google"
  * or the exact strings "foo" and "bar".
  *
- * The same two calls are also written with libraries:
- * - pact_contract_apiexample.spec.ts declares the contract with Pact and calls a local mock.
- * - zog_contract_apiexample.spec.ts checks the live response body with Zod.
+ * zog_contract_apiexample.spec.ts checks the same two calls with Zod.
  * This file calls the live servers and checks the contract with Playwright expects.
  */
 
