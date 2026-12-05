@@ -16,7 +16,7 @@ export default defineConfig({
 
   //this will run a custom API using json server that will
   webServer: {
-    command: 'npx json-server --watch tests/API_testing/Tests_using_cutom_API/students.json --port 3000',
+    command: 'npx json-server tests/API_testing/Tests_using_cutom_API/students.json --port 3000',
     url: 'http://localhost:3000/students',
     reuseExistingServer: !process.env.CI,
     timeout: 60 * 1000, // optional: wait time for server start
