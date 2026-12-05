@@ -1,6 +1,6 @@
 // same folder so single dot
 //the students.json (contains the data) -> fixture gets the json -> test gets the fixture
-//as this test is using custom created API so that is being run from playwright config so if anyother api is needed change the endpoints
+//These tests call the local students API at http://localhost:3000. Start that API before running this file.
 //
 
 
