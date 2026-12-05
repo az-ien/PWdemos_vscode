@@ -13,6 +13,8 @@ import { defineConfig, devices } from '@playwright/test';
  */
 export default defineConfig({
   testDir: './tests',
+  // GitHub Actions sets CI. API specs stay in the project for a local run.
+  testIgnore: process.env.CI ? '**/API_testing/**' : undefined,
 
   //timeout: 60000,        // default timeout fo all tests globally default is 30 this changes it to 60 seconds
   //expect:{timeout: 10000},   // longer wait for all expect condtions default is 5 this changes it to 10 seconds 
